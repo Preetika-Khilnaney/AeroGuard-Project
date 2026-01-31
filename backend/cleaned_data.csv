@@ -1,1 +1,3 @@
-Station ID,State,City,station,timestamp,pm25,pm10,NO (µg/m³),no2,NOx (ppb),NH3 (µg/m³),SO2 (µg/m³),co,Ozone (µg/m³),Benzene (µg/m³),Toluene (µg/m³),Xylene (µg/m³),O Xylene (µg/m³),Eth-Benzene (µg/m³),MP-Xylene (µg/m³),temp,humidity,wind_speed,wind_dir,RF (mm),TOT-RF (mm),SR (W/mt2),BP (mmHg),VWS (m/s),hour,day_of_week,month,traffic_index,pm25_lag1,wind_speed_lag1
+version https://git-lfs.github.com/spec/v1
+oid sha256:11273ce52c6e480d616d5937ccc766ade5ec8802498ac689c4078902170f6eb5
+size 386
