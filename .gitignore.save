@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Data & models
+data/
+datasets/
+models/
+*.pt
+*.h5
+*.pkl
+
+# Logs & cache
+*.log
+.ipynb_checkpoints/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Env
+.env
+

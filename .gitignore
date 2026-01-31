@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Data & ML models
+data/
+datasets/
+models/
+*.pt
+*.h5
+*.pkl
+*.joblib
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# System / env
+.env
+.DS_Store
+*.log
+

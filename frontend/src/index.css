@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --bg-dark: #050505;
+  --bg-panel: #0A0A0A;
+  --border-dim: rgba(255, 255, 255, 0.08);
+  --border-bright: rgba(255, 255, 255, 0.2);
+  --accent-red: #E11D48;
+  --accent-green: #22C55E;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  background-color: var(--bg-dark);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+#root {
+  height: 100%;
+}
+
+/* Typography */
+.font-sans { font-family: 'Inter', sans-serif; }
+.font-display { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.03em; }
+
+/* Contour Pattern Background */
+.bg-contour {
+  background-color: var(--bg-dark);
+  background-image: 
+    radial-gradient(circle at 100% 50%, transparent 20%, rgba(255,255,255,0.03) 21%, rgba(255,255,255,0.03) 34%, transparent 35%, transparent),
+    radial-gradient(circle at 0% 50%, transparent 20%, rgba(255,255,255,0.03) 21%, rgba(255,255,255,0.03) 34%, transparent 35%, transparent);
+  background-size: 60px 60px;
+}
+
+/* Minimal Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+}
+
+/* Utilities */
+.panel {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-dim);
+}
+
+.panel-hover:hover {
+  border-color: var(--border-bright);
+}
+
+.text-accent-red { color: var(--accent-red); }
+.text-accent-green { color: var(--accent-green); }
+.bg-aero-green { background-color: var(--accent-green); }
+.accent-aero-green { accent-color: var(--accent-green); }

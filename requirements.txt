@@ -1,0 +1,13 @@
+pandas
+numpy
+fastapi
+uvicorn
+xgboost
+scikit-learn
+prophet
+pykrige
+google-generativeai
+python-dotenv
+joblib
+requests
+scipy
